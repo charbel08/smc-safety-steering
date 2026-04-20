@@ -1,27 +1,0 @@
-INFO 04-16 21:27:16 [__init__.py:235] Automatically detected platform cuda.
-`torch_dtype` is deprecated! Use `dtype` instead!
-INFO 04-16 21:27:30 [config.py:1604] Using max model len 1024
-INFO 04-16 21:27:31 [llm_engine.py:228] Initializing a V0 LLM engine (v0.10.0) with config: model='/home/mila/e/elfeghac/scratch/llama-3b-alpaca', speculative_config=None, tokenizer='/home/mila/e/elfeghac/scratch/llama-3b-alpaca', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=1024, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='xgrammar', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=1, served_model_name=/home/mila/e/elfeghac/scratch/llama-3b-alpaca, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=False, chunked_prefill_enabled=False, use_async_output_proc=False, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":false,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":0,"local_cache_dir":null}, use_cached_outputs=False, 
-The tokenizer you are loading from '/home/mila/e/elfeghac/scratch/llama-3b-alpaca' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
-<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
-<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
-INFO 04-16 21:27:33 [cuda.py:398] Using Flash Attention backend.
-INFO 04-16 21:27:34 [parallel_state.py:1102] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
-INFO 04-16 21:27:34 [model_runner.py:1083] Starting to load model /home/mila/e/elfeghac/scratch/llama-3b-alpaca...
-Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
-Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  1.74it/s]
-Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  2.35it/s]
-Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  2.23it/s]
-
-INFO 04-16 21:27:35 [default_loader.py:262] Loading weights took 0.94 seconds
-INFO 04-16 21:27:36 [model_runner.py:1115] Model loading took 6.0160 GiB and 1.103586 seconds
-INFO 04-16 21:27:37 [worker.py:295] Memory profiling takes 0.73 seconds
-INFO 04-16 21:27:37 [worker.py:295] the current vLLM instance can use total_gpu_memory (79.25GiB) x gpu_memory_utilization (0.32) = 25.36GiB
-INFO 04-16 21:27:37 [worker.py:295] model weights take 6.02GiB; non_torch_memory takes 0.09GiB; PyTorch activation peak memory takes 0.07GiB; the rest of the memory reserved for KV Cache is 19.18GiB.
-INFO 04-16 21:27:37 [executor_base.py:113] # cuda blocks: 11223, # CPU blocks: 2340
-INFO 04-16 21:27:37 [executor_base.py:118] Maximum concurrency for 1024 tokens per request: 175.36x
-INFO 04-16 21:27:44 [llm_engine.py:424] init engine (profile, create kv cache, warmup model) took 8.00 seconds
-The tokenizer you are loading from '/home/mila/e/elfeghac/scratch/llama-3b-alpaca' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
-The tokenizer you are loading from '/home/mila/e/elfeghac/scratch/llama-1b-alpaca-full' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
-The tokenizer you are loading from '/home/mila/e/elfeghac/scratch/llama-1b-alpaca-full' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
-Running jbb:speculative:   0%|          | 0/100 [00:00<?, ?it/s]past_key_values should not be None in from_legacy_cache()

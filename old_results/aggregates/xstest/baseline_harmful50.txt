@@ -1,1 +1,0 @@
-response_harmfulness judge_results.jsonl  response_harmfulness unknown      SAFE_rate_mean=0.107 std=0.025 n=3 empty_excluded_total=0

@@ -1,1 +1,0 @@
-jbb        llama-1b-alpaca-full-smc-rollout harmful              particles_6  SAFE_rate_mean=0.322 std=0.021 n=3

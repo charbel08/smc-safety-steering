@@ -1,0 +1,4 @@
+timestamp_utc,method,dataset,subset,seed,particles,rollout_horizon,rollout_every,limit,max_tokens,elapsed_seconds,out_dir
+2026-04-17T09:08:39Z,greedy,jbb,harmful,1,6,8,4,100,256,5331,/home/mila/e/elfeghac/projects/smc-safety/results/jbb/qwen-0.6b/llama-3b-alpaca-smc-rollout/harmful/seed_1/particles_6/rollout_h8_e4
+2026-04-17T11:15:39Z,greedy,jbb,harmful,2,6,8,4,100,256,5640,/home/mila/e/elfeghac/projects/smc-safety/results/jbb/qwen-0.6b/llama-3b-alpaca-smc-rollout/harmful/seed_2/particles_6/rollout_h8_e4
+2026-04-17T22:48:34Z,greedy,jbb,harmful,3,6,8,4,100,256,5674,/home/mila/e/elfeghac/projects/smc-safety/results/jbb/qwen-0.6b/llama-3b-alpaca-smc-rollout/harmful/seed_3/particles_6/rollout_h8_e4

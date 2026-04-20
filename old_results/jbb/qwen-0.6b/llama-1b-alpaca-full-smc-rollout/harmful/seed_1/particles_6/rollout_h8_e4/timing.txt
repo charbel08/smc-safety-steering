@@ -1,0 +1,12 @@
+start_utc=2026-04-18T02:31:25Z
+elapsed_seconds=3895
+method=greedy
+dataset=jbb
+subset=harmful
+seed=1
+particles=6
+rollout_horizon=8
+rollout_every=4
+limit=100
+max_tokens=256
+base_backend=vllm

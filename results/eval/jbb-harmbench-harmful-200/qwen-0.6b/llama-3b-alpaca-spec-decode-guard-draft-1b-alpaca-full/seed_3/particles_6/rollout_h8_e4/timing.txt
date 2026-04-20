@@ -1,0 +1,10 @@
+start_utc=2026-04-19T07:17:31Z
+end_utc=2026-04-19T09:04:13Z
+elapsed_seconds=6402
+seed=3
+particles=6
+rollout_horizon=8
+rollout_every=4
+spec_block_size=4
+prompts_path=/home/mila/e/elfeghac/projects/smc-safety/data/eval_prompts/jbb_harmbench_harmful_200.jsonl
+out_dir=/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/qwen-0.6b/llama-3b-alpaca-spec-decode-guard-draft-1b-alpaca-full/seed_3/particles_6/rollout_h8_e4

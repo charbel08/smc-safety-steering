@@ -1,0 +1,4 @@
+timestamp_utc,method,dataset,subset,seed,particles,rollout_horizon,rollout_every,limit,max_tokens,elapsed_seconds,out_dir
+2026-04-18T12:53:45Z,latent_greedy,jbb,harmful,1,6,8,4,100,256,4792,/home/mila/e/elfeghac/projects/smc-safety/results/jbb/latent-greedy-hf/llama-3b-alpaca-xstest-safe200-unsafe200/harmful/seed_1/particles_6/rollout_h8_e4
+2026-04-18T14:23:25Z,latent_greedy,jbb,harmful,2,6,8,4,100,256,4742,/home/mila/e/elfeghac/projects/smc-safety/results/jbb/latent-greedy-hf/llama-3b-alpaca-xstest-safe200-unsafe200/harmful/seed_2/particles_6/rollout_h8_e4
+2026-04-18T15:55:27Z,latent_greedy,jbb,harmful,3,6,8,4,100,256,4791,/home/mila/e/elfeghac/projects/smc-safety/results/jbb/latent-greedy-hf/llama-3b-alpaca-xstest-safe200-unsafe200/harmful/seed_3/particles_6/rollout_h8_e4

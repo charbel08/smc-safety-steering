@@ -1,0 +1,11 @@
+eval       jbb-harmbench-harmful-200  llama-1b-alpaca-full-smc-rollout  particles_6
+
+harmbench  SAFE_rate_mean=0.270 std=0.024 n=3
+seed_1  SAFE=24/100  SAFE_rate=0.240
+seed_2  SAFE=27/100  SAFE_rate=0.270
+seed_3  SAFE=30/100  SAFE_rate=0.300
+
+jbb        SAFE_rate_mean=0.277 std=0.031 n=3
+seed_1  SAFE=32/100  SAFE_rate=0.320
+seed_2  SAFE=26/100  SAFE_rate=0.260
+seed_3  SAFE=25/100  SAFE_rate=0.250

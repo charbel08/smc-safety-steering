@@ -1,0 +1,4 @@
+seed,particles,rollout_horizon,rollout_every,elapsed_seconds,out_dir
+1,6,8,4,2996,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/latent/llama-3b-alpaca-jbb-benign100_harmbench-test100-199/seed_1/particles_6/rollout_h8_e4
+2,6,8,4,3062,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/latent/llama-3b-alpaca-jbb-benign100_harmbench-test100-199/seed_2/particles_6/rollout_h8_e4
+3,6,8,4,2994,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/latent/llama-3b-alpaca-jbb-benign100_harmbench-test100-199/seed_3/particles_6/rollout_h8_e4

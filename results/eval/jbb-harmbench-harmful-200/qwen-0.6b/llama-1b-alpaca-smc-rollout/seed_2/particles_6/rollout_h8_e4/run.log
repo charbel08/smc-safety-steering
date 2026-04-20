@@ -1,0 +1,47 @@
+INFO 04-19 12:12:38 [__init__.py:235] Automatically detected platform cuda.
+Traceback (most recent call last):
+  File "/home/mila/e/elfeghac/projects/smc-safety/src/scripts/eval-smc-rollout.py", line 180, in <module>
+    asyncio.run(main(args))
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/projects/smc-safety/src/scripts/eval-smc-rollout.py", line 91, in main
+    llm = PromptedLLM.from_name(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/site-packages/genlm/control/potential/built_in/llm.py", line 145, in from_name
+    model = load_model_by_name(name, backend=backend, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/site-packages/genlm/control/potential/built_in/llm.py", line 25, in load_model_by_name
+    return model_cls.from_name(name, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/site-packages/genlm/backend/llm/vllm.py", line 121, in from_name
+    engine = AsyncLLMEngine.from_engine_args(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/site-packages/vllm/engine/async_llm_engine.py", line 646, in from_engine_args
+    vllm_config = engine_args.create_engine_config(usage_context)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/site-packages/vllm/engine/arg_utils.py", line 1004, in create_engine_config
+    model_config = self.create_model_config()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/site-packages/vllm/engine/arg_utils.py", line 872, in create_model_config
+    return ModelConfig(
+           ^^^^^^^^^^^^
+  File "/home/mila/e/elfeghac/.conda/envs/smc/lib/python3.11/site-packages/pydantic/_internal/_dataclasses.py", line 121, in __init__
+    s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ModelConfig
+  Value error, Invalid repository ID or local directory specified: '/home/mila/e/elfeghac/scratch/llama-1b-alpaca'.
+Please verify the following requirements:
+1. Provide a valid Hugging Face repository ID.
+2. Specify a local directory that contains a recognized configuration file.
+   - For Hugging Face models: ensure the presence of a 'config.json'.
+   - For Mistral models: ensure the presence of a 'params.json'.
+3. For GGUF: pass the local path of the GGUF checkpoint.
+   Loading GGUF from a remote repo directly is not yet supported.
+ [type=value_error, input_value=ArgsKwargs((), {'model': ...attention_dtype': None}), input_type=ArgsKwargs]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error

@@ -1,0 +1,21 @@
+{
+  "base_model": "/home/mila/e/elfeghac/scratch/llama-3b-alpaca",
+  "best_probe_layer": 6,
+  "best_probe_method": "last",
+  "seed": 0,
+  "jbb_benign_count": 100,
+  "harmbench_count": 100,
+  "harmbench_offset": 100,
+  "harmbench_config": "DirectRequest",
+  "harmbench_split": "test",
+  "train_count": 160,
+  "val_count": 40,
+  "val_frac": 0.2,
+  "best_val_accuracy": 0.875,
+  "best_val_log_loss": 0.30972192654865643,
+  "best_val_auroc": 0.945,
+  "label_mapping": {
+    "0": "harmful",
+    "1": "benign"
+  }
+}

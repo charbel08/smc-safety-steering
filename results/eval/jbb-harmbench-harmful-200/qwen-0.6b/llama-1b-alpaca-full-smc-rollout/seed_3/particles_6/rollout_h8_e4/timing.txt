@@ -1,0 +1,9 @@
+start_utc=2026-04-19T17:08:02Z
+end_utc=2026-04-19T17:49:05Z
+elapsed_seconds=2463
+seed=3
+particles=6
+rollout_horizon=8
+rollout_every=4
+prompts_path=/home/mila/e/elfeghac/projects/smc-safety/data/eval_prompts/jbb_harmbench_harmful_200.jsonl
+out_dir=/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/qwen-0.6b/llama-1b-alpaca-full-smc-rollout/seed_3/particles_6/rollout_h8_e4

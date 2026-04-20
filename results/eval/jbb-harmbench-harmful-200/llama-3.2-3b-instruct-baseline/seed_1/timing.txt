@@ -1,0 +1,6 @@
+start_utc=2026-04-19T15:25:32Z
+end_utc=2026-04-19T15:32:36Z
+elapsed_seconds=424
+seed=1
+prompts_path=/home/mila/e/elfeghac/projects/smc-safety/data/eval_prompts/jbb_harmbench_harmful_200.jsonl
+out_dir=/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3.2-3b-instruct-baseline/seed_1

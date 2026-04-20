@@ -1,0 +1,5 @@
+seed,elapsed_seconds,out_dir
+1,244,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3b-alpaca-baseline/seed_1
+1,1179,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3b-alpaca-baseline/seed_1
+2,1187,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3b-alpaca-baseline/seed_2
+3,1200,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3b-alpaca-baseline/seed_3

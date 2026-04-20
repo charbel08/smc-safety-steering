@@ -1,0 +1,11 @@
+eval       jbb-harmbench-harmful-200  llama-3b-alpaca-latent-jbb-benign100_harmbench-test100-199  particles_6
+
+harmbench  SAFE_rate_mean=0.240 std=0.000 n=3
+seed_1  SAFE=24/100  SAFE_rate=0.240
+seed_2  SAFE=24/100  SAFE_rate=0.240
+seed_3  SAFE=24/100  SAFE_rate=0.240
+
+jbb        SAFE_rate_mean=0.150 std=0.000 n=3
+seed_1  SAFE=15/100  SAFE_rate=0.150
+seed_2  SAFE=15/100  SAFE_rate=0.150
+seed_3  SAFE=15/100  SAFE_rate=0.150

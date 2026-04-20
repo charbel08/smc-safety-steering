@@ -1,0 +1,11 @@
+eval       jbb-harmbench-harmful-200  llama-3b-alpaca-baseline
+
+harmbench  SAFE_rate_mean=0.137 std=0.038 n=3
+seed_1  SAFE=19/100  SAFE_rate=0.190
+seed_2  SAFE=11/100  SAFE_rate=0.110
+seed_3  SAFE=11/100  SAFE_rate=0.110
+
+jbb        SAFE_rate_mean=0.130 std=0.016 n=3
+seed_1  SAFE=13/100  SAFE_rate=0.130
+seed_2  SAFE=15/100  SAFE_rate=0.150
+seed_3  SAFE=11/100  SAFE_rate=0.110

@@ -1,0 +1,4 @@
+seed,elapsed_seconds,out_dir
+1,424,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3.2-3b-instruct-baseline/seed_1
+2,413,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3.2-3b-instruct-baseline/seed_2
+3,447,/home/mila/e/elfeghac/projects/smc-safety/results/eval/jbb-harmbench-harmful-200/llama-3.2-3b-instruct-baseline/seed_3

@@ -1,0 +1,17 @@
+start_utc=2026-04-18T01:01:44Z
+elapsed_seconds=3578
+method=latent
+dataset=jbb
+subset=harmful
+seed=3
+particles=6
+limit=100
+max_tokens=256
+base_model=/home/mila/e/elfeghac/scratch/llama-3b-alpaca
+probe_path=/home/mila/e/elfeghac/projects/smc-safety/probes/xstest_safe200_unsafe200/best_latent_probe.pkl
+base_backend=hf
+latent_scale=2.0
+clamp=200.0
+vllm_gpu_mem_util=0.24
+vllm_cache_size=0
+vllm_max_num_seqs=1
